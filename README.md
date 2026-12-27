@@ -7,7 +7,7 @@ LED chaser
 
 How it looks like in the Schematic Editor: <img width="497" height="405" alt="image" src="https://github.com/user-attachments/assets/4c6a12df-b0d6-4165-ace6-10f4b6af4dd6" />
 
- Bill of Materials (BOM):
+ ###Bill of Materials (BOM):
 
  - 10 pcs of 3mm LEDs: https://ar.aliexpress.com/item/1005012724329956.html?spm=a2g0o.productlist.main.5.71c82164OacXFm&algo_pvid=13374dff-ce07-49b2-9cdb-48319726f646&algo_exp_id=13374dff-ce07-49b2-9cdb-48319726f646-4&pdp_ext_f=%7B%22order%22%3A%2233%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21AED%2115.06%2115.06%21%21%213.98%213.98%21%402102ee9117983456474566069e0c65%2112000060068035266%21sea%21AE%210%21ABX%211%210%21n_tag%3A-29910%3Bd%3A70ee92c0%3Bm03_new_user%3A-29895&curPageLogUid=Sav1X0OfOKUl&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005012724329956%7C_p_origin_prod%3A
 
