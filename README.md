@@ -5,9 +5,9 @@ LED chaser
 
 ★How it looks like in the PCB Editor: https://cdn.hackclub.com/01a2b5e8-bcfb-737a-bb60-771e8903ac22/Screenshot%202026-12-27%20084332.png
 
-How it looks like in the Schematic Editor: https://cdn.hackclub.com/01a2b5e8-bdcc-74eb-b4a1-c27f9ce8a5f9/Screenshot%202026-12-27%20084513.png
+★How it looks like in the Schematic Editor: https://cdn.hackclub.com/01a2b5e8-bdcc-74eb-b4a1-c27f9ce8a5f9/Screenshot%202026-12-27%20084513.png
 
-How it looks like in the 3D viewer: https://cdn.hackclub.com/01a2b5e8-9894-7c16-a8bf-6c7e5da661b2/Screenshot%202026-12-26%20205538.png
+★How it looks like in the 3D viewer: https://cdn.hackclub.com/01a2b5e8-9894-7c16-a8bf-6c7e5da661b2/Screenshot%202026-12-26%20205538.png
 
  ### Bill of Materials (BOM):
 
